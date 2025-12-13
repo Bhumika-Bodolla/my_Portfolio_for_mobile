@@ -7,7 +7,8 @@ export default function About() {
       <div className="about-grid">
 
         <motion.img
-          src="/images/profile.jpg"
+          src={`${import.meta.env.BASE_URL}images/bhumika_photo.jpg`}
+
           className="about-img"
           initial={{ opacity: 0, x: -40 }}
           whileInView={{ opacity: 1, x: 0 }}

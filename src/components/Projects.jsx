@@ -5,12 +5,43 @@ export default function Projects() {
   const [modalData, setModalData] = useState(null);
 
   const projects = [
-    { name: "EcoCart", desc: "AI-based Sustainable Shopping Assistant", tech: "React + Flask + Bootstrap", img: "/images/ecocart.jpg", link: "https://github.com/Bhumika-Bodolla/Eco_Cart" },
-    { name: "EPLQ", desc: "Practice Questions Web App", tech: "JS(DOM), Bootstrap", img: "/images/eplq.jpg", link: "https://github.com/Bhumika-Bodolla/EPLQ-webdev" },
-    { name: "Restaurant Menu", desc: "Interactive restaurant UI", tech: "HTML+ Bootstrap", img: "/images/restaurant.jpg", link: "https://github.com/Bhumika-Bodolla/restuarent-menu" },
-    { name: "Virtual Pet Simulator", desc: "Fun virtual pet game", tech: "HTML + JS", img: "/images/pet.jpg", link: "https://github.com/Bhumika-Bodolla/virtual-pet-simulator" },
-    { name: "Expense Tracker", desc: "Track and manage expenses", tech: "HTML + CSS + JS", img: "/images/expense.jpg", link: "https://github.com/Bhumika-Bodolla/expense-tracker" }
-  ];
+  {
+    name: "EcoCart",
+    desc: "AI-based Sustainable Shopping Assistant",
+    tech: "React + Flask + Bootstrap",
+    img: `${import.meta.env.BASE_URL}images/ecocart.jpg`,
+    link: "https://github.com/Bhumika-Bodolla/Eco_Cart"
+  },
+  {
+    name: "EPLQ",
+    desc: "Practice Questions Web App",
+    tech: "JS(DOM), Bootstrap",
+    img: `${import.meta.env.BASE_URL}images/eplq.jpg`,
+    link: "https://github.com/Bhumika-Bodolla/EPLQ-webdev"
+  },
+  {
+    name: "Restaurant Menu",
+    desc: "Interactive restaurant UI",
+    tech: "HTML+ Bootstrap",
+    img: `${import.meta.env.BASE_URL}images/restaurant.jpg`,
+    link: "https://github.com/Bhumika-Bodolla/restuarent-menu"
+  },
+  {
+    name: "Virtual Pet Simulator",
+    desc: "Fun virtual pet game",
+    tech: "HTML + JS",
+    img: `${import.meta.env.BASE_URL}images/pet.jpg`,
+    link: "https://github.com/Bhumika-Bodolla/virtual-pet-simulator"
+  },
+  {
+    name: "Expense Tracker",
+    desc: "Track and manage expenses",
+    tech: "HTML + CSS + JS",
+    img: `${import.meta.env.BASE_URL}images/expense.jpg`,
+    link: "https://github.com/Bhumika-Bodolla/expense-tracker"
+  }
+];
+
 
   return (
     <section id="projects" className="container">

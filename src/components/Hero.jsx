@@ -6,6 +6,8 @@ export default function Hero() {
   return (
     <section id="home" className="hero">
       <div className="container hero-inner">
+        
+        {/* LEFT CONTENT */}
         <div className="hero-left">
           <Parallax speed={-10}>
             <motion.h1
@@ -38,14 +40,21 @@ export default function Hero() {
           </motion.a>
         </div>
 
+        {/* RIGHT IMAGE */}
         <motion.div
           className="hero-right"
           initial={{ opacity: 0, x: 40 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <img src="/images/bhumika_photo.jpg" alt="Bhumika" className="hero-img" />
+          <img
+            src={`${import.meta.env.BASE_URL}images/bhumika_photo.jpg`}
+            alt="Bhumika"
+            className="hero-img"
+            loading="lazy"
+          />
         </motion.div>
+
       </div>
     </section>
   );
