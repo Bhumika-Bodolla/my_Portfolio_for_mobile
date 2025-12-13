@@ -1,7 +1,7 @@
-import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: '/MY_Portfolio/',   // ✅ EXACT repo name (case-sensitive)
-})
+  base: "/MY_Portfolio/",
+});
