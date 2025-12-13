@@ -11,7 +11,10 @@ import Projects from "./components/Projects";
 import Certificates from "./components/Certificates";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+
 import ParticlesBackground from "./components/ParticlesBackground";
+
+import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 
 export default function App() {
   const [dark, setDark] = useState(false);
