@@ -1,22 +1,36 @@
-import React from "react";
+import React, { useState } from "react";
+import { FaBars, FaTimes } from "react-icons/fa";
 
 export default function Navbar({ dark, setDark }) {
+  const [open, setOpen] = useState(false);
+
   return (
     <header className="nav">
       <div className="container nav-inner">
         <div className="brand">Bodolla Bhumika</div>
-        <nav className="links">
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#timeline">Timeline</a>
-          <a href="#internships">Experience</a>
 
+        {/* HAMBURGER ICON */}
+        <div className="hamburger" onClick={() => setOpen(!open)}>
+          {open ? <FaTimes /> : <FaBars />}
+        </div>
 
-          <a href="#projects">Projects</a>
-          <a href="#certificates">Certificates</a>
+        {/* NAV LINKS */}
+        <nav className={`links ${open ? "open" : ""}`}>
+          <a href="#about" onClick={() => setOpen(false)}>About</a>
+          <a href="#skills" onClick={() => setOpen(false)}>Skills</a>
+          <a href="#timeline" onClick={() => setOpen(false)}>Timeline</a>
+          <a href="#internships" onClick={() => setOpen(false)}>Experience</a>
+          <a href="#projects" onClick={() => setOpen(false)}>Projects</a>
+          <a href="#certificates" onClick={() => setOpen(false)}>Certificates</a>
+          <a href="#contact" onClick={() => setOpen(false)}>Contact</a>
 
-          <a href="#contact">Contact</a>
-          <button onClick={() => setDark(!dark)} className="theme-btn">
+          <button
+            onClick={() => {
+              setDark(!dark);
+              setOpen(false);
+            }}
+            className="theme-btn"
+          >
             {dark ? "Light" : "Dark"}
           </button>
         </nav>
